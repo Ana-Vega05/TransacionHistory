@@ -1,0 +1,15 @@
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.csproj.AssemblyReference.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.AssemblyInfoInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.AssemblyInfo.cs
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.csproj.CoreCompileInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\bin\Debug\net9.0\TransactionHistory.Application.deps.json
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\bin\Debug\net9.0\TransactionHistory.Application.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\bin\Debug\net9.0\TransactionHistory.Application.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\bin\Debug\net9.0\TransactionHistory.Domain.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\bin\Debug\net9.0\TransactionHistory.Domain.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\Transact.EF2FFF25.Up2Date
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\refint\TransactionHistory.Application.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\TransactionHistory.Application.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Application\obj\Debug\net9.0\ref\TransactionHistory.Application.dll

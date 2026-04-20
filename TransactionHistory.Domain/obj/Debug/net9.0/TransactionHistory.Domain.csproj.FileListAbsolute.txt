@@ -1,0 +1,11 @@
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\bin\Debug\net9.0\TransactionHistory.Domain.deps.json
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\bin\Debug\net9.0\TransactionHistory.Domain.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\bin\Debug\net9.0\TransactionHistory.Domain.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.AssemblyInfoInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.AssemblyInfo.cs
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.csproj.CoreCompileInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\refint\TransactionHistory.Domain.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\TransactionHistory.Domain.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Domain\obj\Debug\net9.0\ref\TransactionHistory.Domain.dll

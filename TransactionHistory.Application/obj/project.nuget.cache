@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "IbUSTKzuEJw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Anaclaudia\\Downloads\\TransactionHistory\\TransactionHistory\\TransactionHistory.Application\\TransactionHistory.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\dtos\\1.1.0\\dtos.1.1.0.nupkg.sha512",
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\microsoft.extensions.configuration\\11.0.0-preview.2.26159.112\\microsoft.extensions.configuration.11.0.0-preview.2.26159.112.nupkg.sha512",
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\11.0.0-preview.2.26159.112\\microsoft.extensions.configuration.abstractions.11.0.0-preview.2.26159.112.nupkg.sha512",
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\microsoft.extensions.primitives\\11.0.0-preview.2.26159.112\\microsoft.extensions.primitives.11.0.0-preview.2.26159.112.nupkg.sha512",
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\Anaclaudia\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}

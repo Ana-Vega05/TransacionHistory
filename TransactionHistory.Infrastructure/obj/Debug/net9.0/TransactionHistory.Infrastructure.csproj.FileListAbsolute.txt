@@ -1,0 +1,15 @@
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\bin\Debug\net9.0\TransactionHistory.Infrastructure.deps.json
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\bin\Debug\net9.0\TransactionHistory.Infrastructure.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\bin\Debug\net9.0\TransactionHistory.Infrastructure.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\bin\Debug\net9.0\TransactionHistory.Domain.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\bin\Debug\net9.0\TransactionHistory.Domain.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.AssemblyInfo.cs
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\Transact.831D8043.Up2Date
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\refint\TransactionHistory.Infrastructure.dll
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\TransactionHistory.Infrastructure.pdb
+C:\Users\anaclaudia.vega\RiderProjects\TransactionHistory\TransactionHistory.Infrastructure\obj\Debug\net9.0\ref\TransactionHistory.Infrastructure.dll

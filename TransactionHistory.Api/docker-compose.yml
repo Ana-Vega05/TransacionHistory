@@ -1,0 +1,21 @@
+version: "3.8"
+
+services:
+  zookeeper:
+    image: zookeeper:3.7
+    ports:
+      - "2181:2181"
+
+  hbase:
+    image: dajobe/hbase
+    ports:
+      - "16000:16000"   # HBase Master
+      - "16010:16010"   # Web UI
+      - "16020:16020"   # RegionServer
+      - "9090:9090"     # Thrift Server 
+    environment:
+      - HBASE_CONF_hbase_zookeeper_quorum=zookeeper
+    depends_on:
+      - zookeeper
+    command: >
+      bash -c "start-hbase.sh && hbase thrift start"
